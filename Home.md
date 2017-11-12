@@ -1,3 +1,5 @@
+#   Precios del petroleo_WTI (West Texas Intermediate)
+
 # 1. Introducción
 Web scraping de los precios oficiales de cierre diario del petróleo WTI por barril en el New York Mercantile
 Exchange (NYMEX)
